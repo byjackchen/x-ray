@@ -1,0 +1,36 @@
+{
+  "_doc": "Settings for the tools in .agents/tools/. The formats they check: docs/schemas.md. The ID rules: docs/ids.md. Change a value here, not in the scripts.",
+  "skill_prefix": "xray",
+  "ids": {
+    "digits": 8,
+    "counted": {
+      "TODO": ".agents/todos/",
+      "IDEA": "discovery/"
+    },
+    "named": {
+      "PROJ": "portfolio/projects/",
+      "DOCS": "portfolio/docs/",
+      "TOOL": "coe/tooling/"
+    }
+  },
+  "history": [".agents/notes/", "snapshots/"],
+  "skip": ["docs/templates/"],
+  "retired_roles": [],
+  "action_kinds": {
+    "internal": ["decide", "research", "plan", "edit", "change", "patch", "handoff", "tracker-write", "wiki-write"],
+    "gated": ["message", "meeting", "publish", "install", "release"]
+  },
+  "decided": ["decided by the maintainer", "decided with the maintainer", "changed by the maintainer", "confirmed by the maintainer"],
+  "handoff_fields": ["Repo", "Goal", "Context", "Steps and constraints", "Done when", "Verify", "Report back"],
+  "limits": {
+    "open_todos": 20,
+    "thread_lines": 40,
+    "thread_chars": 15000,
+    "note_age_days": 45,
+    "proposal_age_days": 14,
+    "approved_idle_days": 7,
+    "one_batch_ai_hours": 16,
+    "archive_after_days": 14
+  },
+  "tracker_item_url": null
+}

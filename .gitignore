@@ -1,0 +1,10 @@
+# Private inputs, the host note, audit logs: never committed
+local-data/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS and editors
+.DS_Store
+node_modules/
