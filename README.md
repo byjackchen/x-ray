@@ -54,3 +54,7 @@ What changed in each version: [CHANGELOG.md](CHANGELOG.md). Each version is a gi
 - A mistake seen twice becomes a check.
 
 Requirements: Python 3.8 or later for the tools (standard library only), git, and Claude Code (or another agent that reads `AGENTS.md` and skills).
+
+## License
+
+[MIT](LICENSE). Keep the `LICENSE` file in your copy.

@@ -333,6 +333,7 @@ x-ray/
 ├── CLAUDE.md -> AGENTS.md       软链接：Claude Code 读 CLAUDE.md，别的代理工具读 AGENTS.md
 ├── README.md                    给人看的入口
 ├── CHANGELOG.md                 版本记录：每个版本改了什么、要不要迁移
+├── LICENSE                      MIT 许可证
 ├── .gitignore                   忽略 local-data/ 等
 ├── .claude/skills -> ../.agents/skills    软链接：让 /xray-<role> 斜杠命令可用
 ├── .agents/
@@ -2016,7 +2017,7 @@ MCP 服务器配置在 `.mcp.json` 里，属于访问设置（第 25 章）。�
 
 **脚手架本身就是最小可用版本。** 它有总规则、五个核心角色、前门和工人规则、议题格式、脚本、两个暂停中的定时任务和全部模板。从零到能用，大约需要一个小时：
 
-1. **建你自己的仓库。** 把脚手架复制到一个新仓库里。**你的仓库会存放团队的工作资料，所以要设成私有**，不要直接用公开的脚手架仓库工作。保留 `CHANGELOG.md`：它里面最新的版本条目（Unreleased 下面那一条），就是你的起点。
+1. **建你自己的仓库。** 把脚手架复制到一个新仓库里。**你的仓库会存放团队的工作资料，所以要设成私有**，不要直接用公开的脚手架仓库工作。保留 `CHANGELOG.md`：它里面最新的版本条目（Unreleased 下面那一条），就是你的起点。也保留 `LICENSE`：MIT 许可证要求副本里留着原来的版权声明和许可证全文。
 2. **检查两个软链接还在。** `CLAUDE.md -> AGENTS.md` 和 `.claude/skills -> ../.agents/skills`。有些复制方式（比如某些压缩工具、Windows 上的检出）会把软链接变成普通文件。
 3. **填 AGENTS.md 的"Set up once"段落：** 工单系统的名字和地址、产品仓库所在的目录。填完删掉这一段。
 4. **可选：** 在 `config.json` 里填 `tracker_item_url`，打开"开发议题要挂工单"的检查。

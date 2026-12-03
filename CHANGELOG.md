@@ -8,6 +8,16 @@ Each entry groups its changes under **Added**, **Changed**, **Fixed** and **Remo
 
 Nothing yet. Add each change here, under its group, in the commit that makes it.
 
+## 0.1.1 (2026-12-03)
+
+### Added
+
+- **License:** [LICENSE](LICENSE), MIT. Keep it in your copy ([README.md, "License"](README.md#license)).
+
+### Changed
+
+- [docs/guide.zh.md](docs/guide.zh.md): the folder tree in chapter 6 and step 1 of chapter 44 name the license file.
+
 ## 0.1.0 (2026-12-03)
 
 The first public version.
